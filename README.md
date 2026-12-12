@@ -1,4 +1,4 @@
-# Abot Chat
+# About Chat
 
 A Flutter chat app connected to the Abot PHP API in `api/`.
 
